@@ -1,6 +1,21 @@
 # Inbox de leituras do MOVH
 Candidatas automáticas (PubMed; revisões, meta-análises, ensaios). Nada aqui é verificado: revisar com o professor, aprovar ou descartar e só então passar para `docs/base-teorica.md` do MovhGen.
 ---
+## 2026-11-30 (8 novas, últimos 10 dias)
+### Força e hipertrofia
+- [ ] **Resistance Training to Failure Improves Strength and Performance in Frail Older Adults Regardless of Intensity** Benali M et al., J Cachexia Sarcopenia Muscle (2026). Journal Article, Randomized Controlled Trial. PMID 43095819 doi:10.1002/jcsm.70445. https://pubmed.ncbi.nlm.nih.gov/43095819/
+- [ ] **Creatine Supplementation Across Health and Performance Outcomes: An Umbrella Review of Systematic Reviews and Meta-Analyses** Almeida NR et al., Nutrients (2026). Journal Article, Systematic Review. PMID 43092893 doi:10.3390/nu18223776. https://pubmed.ncbi.nlm.nih.gov/43092893/
+- [ ] **Acute Fatigue and Chronic Adaptations with Set-Termination and Intra-Set Rest Strategies in Resistance Training: An Umbrella Review** Pang K et al., Life (Basel) (2026). Journal Article, Review. PMID 43090668 doi:10.3390/life16111847. https://pubmed.ncbi.nlm.nih.gov/43090668/
+- [ ] **Resistance Training for Hypertrophy in Trained Populations: A Narrative Review and Fatigue-Management Framework (2020-2026)** Tsartsapakis I et al., J Funct Morphol Kinesiol (2026). Journal Article, Review. PMID 43081354 doi:10.3390/jfmk11040454. https://pubmed.ncbi.nlm.nih.gov/43081354/
+
+### Treino híbrido (força + corrida)
+- [ ] **Long-term effects of physical exercise on cardiorespiratory fitness among adults living with human immunodeficiency virus: a systematic review and meta-analysis** Magalhães GG et al., Sao Paulo Med J (2026). Journal Article, Systematic Review. PMID 43097533 doi:10.1590/1516-3180.2025.3436.09042026. https://pubmed.ncbi.nlm.nih.gov/43097533/
+- [ ] **Physical exercise interventions for people with amyotrophic lateral sclerosis: a systematic review with meta-analysis** Herrera Rojas A et al., Neurodegener Dis Manag (2026). Journal Article, Review. PMID 43096161 doi:10.1080/17582024.2026.2767799. https://pubmed.ncbi.nlm.nih.gov/43096161/
+
+### Circuito, funcional e CrossFit
+- [ ] **Virtual Reality Interventions Involving Occupational Therapists in Adults with Neurological Conditions: A Scoping Review** Palacios-Falla SA et al., Brain Sci (2026). Journal Article, Review. PMID 43088362 doi:10.3390/brainsci16111245. https://pubmed.ncbi.nlm.nih.gov/43088362/
+- [ ] **Prevalence and Associated Factors of Pelvic Floor Dysfunction in Women Who Practice CrossFit®: A Systematic Review** Arbieto ERM et al., Int Urogynecol J (2026). Journal Article, Review. PMID 43073550 doi:10.1007/s00192-026-06971-3. https://pubmed.ncbi.nlm.nih.gov/43073550/
+
 ## 2026-11-23 (3 novas, últimos 10 dias)
 ### Força e hipertrofia
 - [ ] **Efficacy and safety of blood flow restriction exercise training in adults aged 60 years and older: an umbrella review of systematic reviews** Chen S et al., BMC Geriatr (2026). Journal Article, Systematic Review. PMID 43069040 doi:10.1186/s12877-026-08156-5. https://pubmed.ncbi.nlm.nih.gov/43069040/
