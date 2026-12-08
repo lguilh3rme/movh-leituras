@@ -1,6 +1,14 @@
 # Inbox de leituras do MOVH
 Candidatas automáticas (PubMed; revisões, meta-análises, ensaios). Nada aqui é verificado: revisar com o professor, aprovar ou descartar e só então passar para `docs/base-teorica.md` do MovhGen.
 ---
+## 2026-12-08 (3 novas, últimos 10 dias)
+### Força e hipertrofia
+- [ ] **[Management of community-acquired pneumonia in adults: 2026 clinical practice guidelines by the Chinese Thoracic Society]** Chinese Thoracic Society et al., Zhonghua Jie He He Hu Xi Za Zhi (2026). Journal Article, Practice Guideline. PMID 43144860 doi:10.3760/cma.j.cn112147-20260930-00594. https://pubmed.ncbi.nlm.nih.gov/43144860/
+
+### HIIT e condicionamento
+- [ ] **Effects of Exercise Type and Dose on Cardiorespiratory Fitness in Children and Adolescents: A Systematic Review and Bayesian Multilevel Network Meta-Analysis** Chen Z et al., J Sports Sci Med (2026). Journal Article, Network Meta-Analysis. PMID 43129730 doi:10.52082/jssm.2026.950. https://pubmed.ncbi.nlm.nih.gov/43129730/
+- [ ] **Global trends and hotspots in high-intensity interval training among older adults: a bibliometric analysis based on Web of Science and Scopus** Li X et al., Front Physiol (2026). Journal Article, Systematic Review. PMID 43128395 doi:10.3389/fphys.2026.1925012. https://pubmed.ncbi.nlm.nih.gov/43128395/
+
 ## 2026-11-30 (8 novas, últimos 10 dias)
 ### Força e hipertrofia
 - [ ] **Resistance Training to Failure Improves Strength and Performance in Frail Older Adults Regardless of Intensity** Benali M et al., J Cachexia Sarcopenia Muscle (2026). Journal Article, Randomized Controlled Trial. PMID 43095819 doi:10.1002/jcsm.70445. https://pubmed.ncbi.nlm.nih.gov/43095819/
